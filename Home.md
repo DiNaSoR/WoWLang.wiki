@@ -6,14 +6,16 @@ Our project uses an automated system to generate release notes based on commit m
 
 | Label | Icon | Description | Example Usage |
 |-------|------|-------------|---------------|
-| `[fea]` | ✨ | New Features | `[fea] Add user authentication system` |
-| `[bug]` | 🐛 | Bug Fixes | `[bug] Fix crash when loading large files` |
-| `[per]` | ⚡ | Performance Improvements | `[per] Optimize database queries` |
-| `[ref]` | 🔧 | Code Refactoring | `[ref] Restructure combat system for better maintainability` |
+| `[fea]` | ✨ | New Features | `[fea] Add new translation area` |
+| `[bug]` | 🐛 | Bug Fixes | `[bug] Fix crash or anything else` |
+| `[per]` | ⚡ | Performance Improvements | `[per] Optimize database` |
+| `[ref]` | 🔧 | Code Refactoring | `[ref] Restructure WoWLang` |
 | `[docs]` | 📚 | Documentation Updates | `[docs] Update installation instructions in README` |
-| `[test]` | 🧪 | Tests | `[test] Add unit tests for login functionality` |
-| `[add]` | ➕ | New Additions | `[add] Introduce new spell effects` |
-| `[up]` | 🔄 | Updates | `[up] Update dependency versions` |
+| `[test]` | 🧪 | Tests | `[test] Add test functions` |
+| `[add]` | ➕ | New Additions | `[add] Introduce new translation or system` |
+| `[up]` | 🔄 | Updates | `[up] Update translations` |
+
+For Translation specific Lang use like this `[up] WoWAR - Update translation`
 
 ## 🚀 How to Use Labels
 
